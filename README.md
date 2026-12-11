@@ -64,3 +64,7 @@ For questions, use the [Portolan Google Group](https://groups.google.com/g/porto
 
 Portolan is an open-source standard under the Apache-2.0 license.
 Visit the [Portolan website](https://www.portolan-sdi.org/) for the overview and documentation.
+
+<!-- ops-sync:begin — synced from portolan-sdi/portolan-ops. Edit there. -->
+[![CI by RunsOn](https://img.shields.io/badge/CI%20by-RunsOn-blue)](https://runs-on.com/)
+<!-- ops-sync:end -->
